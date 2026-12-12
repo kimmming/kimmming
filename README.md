@@ -7,15 +7,11 @@
 <p align="center">
   <a href="https://minblogs.com/">
     <strong>Explore my latest work here ↗</strong>
-  </a>
-
-  <p align="center">
+    <br />
+    <br />
     <img width="345" height="223" alt="Workspace — Overview" src="https://github.com/user-attachments/assets/0e2a1bf9-b853-4df8-bcdb-7ca6ea76e528" />
-  </p>
-
+  </a>
 </p>
-
-
 
 
 ---
