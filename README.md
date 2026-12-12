@@ -9,7 +9,7 @@
     <strong>Explore my latest work here 🌐 </strong>
     <br />
     <br />
-    <img width="345" height="223" alt="Workspace — Overview" src="https://github.com/user-attachments/assets/0e2a1bf9-b853-4df8-bcdb-7ca6ea76e528" />
+    <img width="690" height="446" alt="Workspace — Overview" src="https://github.com/user-attachments/assets/0e2a1bf9-b853-4df8-bcdb-7ca6ea76e528" />
   </a>
 </p>
 
