@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://minblogs.com/"><strong>Visit minblogs.com ↗</strong></a>
+  <a href="https://minblogs.com/"><strong>Explore my latest work here ↗</strong></a>
 </p>
 
 ---
