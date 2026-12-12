@@ -5,7 +5,7 @@
 <h1 align="center">Minji Kim</h1>
 
 <p align="center">
-  Frontend developer · Personal portfolio and knowledge archive
+  Software developer · Personal portfolio and knowledge archive
 </p>
 
 <p align="center">
