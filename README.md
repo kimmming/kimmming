@@ -2,4 +2,4 @@
 
 Personal portfolio, experiments, and knowledge archive.
 
-[Visit minblogs.com](https://minblogs.com)
+[Visit the portfolio](https://minji-portfolio.miiing0204.workers.dev/)
